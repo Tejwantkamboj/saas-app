@@ -1,0 +1,7 @@
+{
+  "watch": ["src", "scripts"],
+  "ext": "js,json,hbs",
+  "ignore": ["logs", "node_modules"],
+  "exec": "node src/server.js"
+}
+
